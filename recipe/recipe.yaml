@@ -12,7 +12,7 @@ source:
   sha256: cbfd4e798766b1afb50fe336aaef4ec9262a1fdf4bf7048426fbec5f41e52490
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - package:
@@ -36,6 +36,9 @@ outputs:
         - wheel
       run:
         - python >=${{ python_min }}
+        # mamba does not add pip to new environments unless python is
+        # requested explicitly
+        - pip
         - fslpy
         - h5io
         - h5py
