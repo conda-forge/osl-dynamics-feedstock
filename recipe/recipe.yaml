@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.0"
+  version: "3.10.1"
 
 recipe:
   name: osl-dynamics
@@ -9,10 +9,10 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/o/osl-dynamics/osl_dynamics-${{ version }}.tar.gz
-  sha256: cbfd4e798766b1afb50fe336aaef4ec9262a1fdf4bf7048426fbec5f41e52490
+  sha256: 1f7b0a92a750d192f368f62a676302f9a96d1e612974de5d3a9883557f4f7e95
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
@@ -59,6 +59,7 @@ outputs:
         - pandas
         - pooch
         - pyside6
+        - python-picard
         - pyvista
         - pyvistaqt
         - pyyaml
