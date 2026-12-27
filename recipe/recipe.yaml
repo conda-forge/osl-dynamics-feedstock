@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.1"
+  version: "3.10.2"
 
 recipe:
   name: osl-dynamics
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/o/osl-dynamics/osl_dynamics-${{ version }}.tar.gz
-  sha256: 1f7b0a92a750d192f368f62a676302f9a96d1e612974de5d3a9883557f4f7e95
+  sha256: f532116b516b659d46fc372a268c1f324453a7f28e6e9508351c99ddc2efa4ec
 
 build:
   number: 0
